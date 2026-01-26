@@ -1,0 +1,85 @@
+/* 1. Imports */
+@import url('https://fonts.googleapis.com');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0f172a;
+    color: white;
+    font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+}
+
+/* 2. Splash Screen */
+#splash {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background-color: #1a234d; /* Brand Dark Blue */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    transition: opacity 0.8s ease, visibility 0.8s;
+}
+
+/* 3. Pulsing Logo Container */
+.logo-container {
+    text-align: center;
+    position: relative;
+    /* The pulse effect to keep it dynamic */
+    animation: logoPulse 2.5s infinite ease-in-out;
+}
+
+@keyframes logoPulse {
+    0%, 100% { transform: scale(1); opacity: 0.95; }
+    50% { transform: scale(1.04); opacity: 1; }
+}
+
+.siemtech-text {
+    font-family: 'Michroma', sans-serif;
+    font-size: clamp(2.5rem, 8vw, 4.5rem);
+    letter-spacing: 5px;
+    color: white;
+    text-transform: uppercase;
+    display: inline-block;
+}
+
+/* Fades from white to cyan on the 'TECH' part */
+.siemtech-text span {
+    background: linear-gradient(90deg, #ffffff 15%, #00d4ff 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.slogan {
+    font-family: 'Inter', sans-serif;
+    font-weight: 300;
+    font-size: clamp(0.7rem, 2vw, 1.1rem);
+    letter-spacing: 8px;
+    margin-top: 20px;
+    color: rgba(255, 255, 255, 0.9);
+    text-transform: uppercase;
+}
+
+/* 4. Logic to hide splash */
+.loaded #splash {
+    opacity: 0;
+    visibility: hidden;
+}
+
+#main-site {
+    opacity: 0;
+    transition: opacity 1s ease;
+}
+
+.loaded #main-site {
+    opacity: 1;
+}
