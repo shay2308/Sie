@@ -1,6 +1,6 @@
 window.addEventListener('DOMContentLoaded', () => {
-    // Wait 2.5 seconds, then redirect to home.html
+    // Wait 2.5 seconds, then hide splash and show main site
     setTimeout(() => {
-        window.location.href = 'home.html';
+        document.body.classList.add('loaded');
     }, 2500); 
 });

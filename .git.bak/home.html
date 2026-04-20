@@ -4,9 +4,16 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Fiber Optic Tech Background</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="/_sdk/element_sdk.js"></script>
   <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300;400;600;800&amp;family=Michroma&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
   <style>
     body {
       box-sizing: border-box;
@@ -225,7 +232,14 @@
    </script>
  </head>
  <body class="h-full m-0 p-0 overflow-y-auto overflow-x-hidden">
-  <main class="relative w-full min-h-screen bg-gradient-to-br from-slate-950 via-slate-900 to-blue-950">
+  <div id="splash">
+    <div class="logo-container">
+      <div class="siemtech-text">SIEM<span>TECH</span></div>
+      <div class="slogan">INNOVATION & EXCELLENCE</div>
+    </div>
+  </div>
+  <div id="main-site">
+   <main class="relative w-full min-h-screen bg-gradient-to-br from-slate-950 via-slate-900 to-blue-950">
    <canvas id="fiber-canvas"></canvas><!-- Realistic Cell Tower -->
    <div class="tower-container">
     <svg width="350" height="550" viewbox="0 0 350 550" xmlns="http://www.w3.org/2000/svg"><!-- Tower Foundation --> <rect x="140" y="520" width="70" height="30" fill="#1e293b" stroke="#334155" stroke-width="2" /> <polygon points="175,520 130,505 220,505" fill="#0f172a" stroke="#1e293b" stroke-width="2" /> <!-- Main Tower Structure (Tapered Lattice) --> <!-- Left vertical beam --> <line x1="150" y1="505" x2="170" y2="80" stroke="#475569" stroke-width="4" stroke-linecap="round" /> <line x1="150" y1="505" x2="170" y2="80" stroke="#64748b" stroke-width="2" /> <!-- Right vertical beam --> <line x1="200" y1="505" x2="180" y2="80" stroke="#475569" stroke-width="4" stroke-linecap="round" /> <line x1="200" y1="505" x2="180" y2="80" stroke="#64748b" stroke-width="2" /> <!-- Horizontal cross beams (creating lattice sections) --> <line x1="150" y1="480" x2="200" y2="480" stroke="#475569" stroke-width="2.5" /> <line x1="152" y1="450" x2="198" y2="450" stroke="#475569" stroke-width="2.5" /> <line x1="154" y1="420" x2="196" y2="420" stroke="#475569" stroke-width="2.5" /> <line x1="156" y1="390" x2="194" y2="390" stroke="#475569" stroke-width="2.5" /> <line x1="158" y1="360" x2="192" y2="360" stroke="#475569" stroke-width="2.5" /> <line x1="160" y1="330" x2="190" y2="330" stroke="#475569" stroke-width="2.5" /> <line x1="162" y1="300" x2="188" y2="300" stroke="#475569" stroke-width="2.5" /> <line x1="164" y1="270" x2="186" y2="270" stroke="#475569" stroke-width="2.5" /> <line x1="166" y1="240" x2="184" y2="240" stroke="#475569" stroke-width="2.5" /> <line x1="167" y1="210" x2="183" y2="210" stroke="#475569" stroke-width="2.5" /> <line x1="168" y1="180" x2="182" y2="180" stroke="#475569" stroke-width="2.5" /> <line x1="169" y1="150" x2="181" y2="150" stroke="#475569" stroke-width="2.5" /> <line x1="169.5" y1="120" x2="180.5" y2="120" stroke="#475569" stroke-width="2.5" /> <line x1="170" y1="90" x2="180" y2="90" stroke="#475569" stroke-width="2.5" /> <!-- Diagonal cross bracing for realism --> <line x1="150" y1="480" x2="198" y2="450" stroke="#334155" stroke-width="1.5" opacity="0.7" /> <line x1="200" y1="480" x2="152" y2="450" stroke="#334155" stroke-width="1.5" opacity="0.7" /> <line x1="154" y1="420" x2="194" y2="390" stroke="#334155" stroke-width="1.5" opacity="0.7" /> <line x1="196" y1="420" x2="156" y2="390" stroke="#334155" stroke-width="1.5" opacity="0.7" /> <line x1="158" y1="360" x2="190" y2="330" stroke="#334155" stroke-width="1.5" opacity="0.7" /> <line x1="192" y1="360" x2="160" y2="330" stroke="#334155" stroke-width="1.5" opacity="0.7" /> <line x1="162" y1="300" x2="186" y2="270" stroke="#334155" stroke-width="1.5" opacity="0.7" /> <line x1="188" y1="300" x2="164" y2="270" stroke="#334155" stroke-width="1.5" opacity="0.7" /> <line x1="166" y1="240" x2="182" y2="210" stroke="#334155" stroke-width="1.5" opacity="0.7" /> <line x1="184" y1="240" x2="168" y2="210" stroke="#334155" stroke-width="1.5" opacity="0.7" /> <line x1="168" y1="180" x2="181" y2="150" stroke="#334155" stroke-width="1.5" opacity="0.7" /> <line x1="182" y1="180" x2="169" y2="150" stroke="#334155" stroke-width="1.5" opacity="0.7" /> <!-- Antenna Platforms (3 tiers with realistic panel antennas) --> <!-- Bottom tier at 340 --> <rect x="145" y="340" width="60" height="3" fill="#334155" stroke="#475569" stroke-width="1" /> <!-- Panel antennas --> <rect x="150" y="315" width="50" height="25" fill="#0095ff" opacity="0.6" stroke="#0284c7" stroke-width="2" rx="2" class="signal-pulse" /> <rect x="152" y="318" width="46" height="6" fill="#3b82f6" opacity="0.8" stroke="#2563eb" stroke-width="1" /> <rect x="152" y="330" width="46" height="6" fill="#3b82f6" opacity="0.8" stroke="#2563eb" stroke-width="1" /> <!-- Middle tier at 230 --> <rect x="150" y="230" width="50" height="3" fill="#334155" stroke="#475569" stroke-width="1" /> <rect x="155" y="205" width="40" height="25" fill="#0095ff" opacity="0.6" stroke="#0284c7" stroke-width="2" rx="2" class="signal-pulse" style="animation-delay: 0.5s;" /> <rect x="157" y="208" width="36" height="6" fill="#3b82f6" opacity="0.8" stroke="#2563eb" stroke-width="1" /> <rect x="157" y="220" width="36" height="6" fill="#3b82f6" opacity="0.8" stroke="#2563eb" stroke-width="1" /> <!-- Top tier at 130 --> <rect x="155" y="130" width="40" height="3" fill="#334155" stroke="#475569" stroke-width="1" /> <rect x="160" y="105" width="30" height="25" fill="#0095ff" opacity="0.6" stroke="#0284c7" stroke-width="2" rx="2" class="signal-pulse" style="animation-delay: 1s;" /> <rect x="162" y="108" width="26" height="6" fill="#3b82f6" opacity="0.8" stroke="#2563eb" stroke-width="1" /> <rect x="162" y="120" width="26" height="6" fill="#3b82f6" opacity="0.8" stroke="#2563eb" stroke-width="1" /> <!-- Top antenna mast --> <line x1="175" y1="80" x2="175" y2="30" stroke="#64748b" stroke-width="3" stroke-linecap="round" /> <!-- Top antenna assembly --> <circle cx="175" cy="25" r="6" fill="#ef4444" opacity="0.9" class="tower-light" /> <line x1="175" y1="30" x2="175" y2="50" stroke="#475569" stroke-width="2" /> <ellipse cx="175" cy="55" rx="10" ry="4" fill="#334155" stroke="#475569" stroke-width="1.5" /> <line x1="165" y1="55" x2="185" y2="55" stroke="#475569" stroke-width="1" /> <!-- Side microwave dishes --> <ellipse cx="165" cy="45" rx="8" ry="3" fill="#1e293b" stroke="#334155" stroke-width="1.5" transform="rotate(-20 165 45)" /> <ellipse cx="185" cy="45" rx="8" ry="3" fill="#1e293b" stroke="#334155" stroke-width="1.5" transform="rotate(20 185 45)" /> <!-- Warning lights on tower sides --> <circle cx="150" cy="400" r="3" fill="#ef4444" opacity="0.8" class="tower-light" style="animation-delay: 0.5s;" /> <circle cx="200" cy="400" r="3" fill="#ef4444" opacity="0.8" class="tower-light" style="animation-delay: 0.5s;" /> <circle cx="156" cy="280" r="3" fill="#ef4444" opacity="0.8" class="tower-light" style="animation-delay: 1s;" /> <circle cx="194" cy="280" r="3" fill="#ef4444" opacity="0.8" class="tower-light" style="animation-delay: 1s;" /> <!-- Animated radio waves emanating from top --> <g transform="translate(175, 100)">
@@ -278,21 +292,21 @@
       <div class="partner-carousel">
        <div class="carousel-viewport">
         <div class="logo-track">
-         <div class="logo-item"><img src="image/1a5b979111297.560c8b8530503-removebg-preview.png" alt="Partner logo 1"></div>
-         <div class="logo-item"><img src="image/Build-It-Hermanus-Logo-removebg-preview.png" alt="Partner logo 2"></div>
-         <div class="logo-item"><img src="image/DAF-logo-01-1024x734-removebg-preview.png" alt="Partner logo 3"></div>
-         <div class="logo-item"><img src="image/imagees.png" alt="Partner logo 4"></div>
-         <div class="logo-item"><img src="image/kisspng-toyota-corolla-car-toyota-motor-sales-u-s-a-inc-1713918574954-removebg-preview.png" alt="Partner logo 5"></div>
-         <div class="logo-item"><img src="image/img.png" alt="Partner logo 6"></div>
-         <div class="logo-item"><img src="image/New-FK-Hire-Logo-PNG-removebg-preview.png" alt="Partner logo 7"></div>
+         <div class="logo-item"><img src="../../image/1a5b979111297.560c8b8530503-removebg-preview.png" alt="Partner logo 1"></div>
+         <div class="logo-item"><img src="../../image/Build-It-Hermanus-Logo-removebg-preview.png" alt="Partner logo 2"></div>
+         <div class="logo-item"><img src="../../image/DAF-logo-01-1024x734-removebg-preview.png" alt="Partner logo 3"></div>
+         <div class="logo-item"><img src="../../image/imagees.png" alt="Partner logo 4"></div>
+         <div class="logo-item"><img src="../../image/kisspng-toyota-corolla-car-toyota-motor-sales-u-s-a-inc-1713918574954-removebg-preview.png" alt="Partner logo 5"></div>
+         <div class="logo-item"><img src="../../image/img.png" alt="Partner logo 6"></div>
+         <div class="logo-item"><img src="../../image/New-FK-Hire-Logo-PNG-removebg-preview.png" alt="Partner logo 7"></div>
          <!-- duplicated set for seamless loop -->
-         <div class="logo-item"><img src="image/1a5b979111297.560c8b8530503-removebg-preview.png" alt="Partner logo 1"></div>
-         <div class="logo-item"><img src="image/Build-It-Hermanus-Logo-removebg-preview.png" alt="Partner logo 2"></div>
-         <div class="logo-item"><img src="image/DAF-logo-01-1024x734-removebg-preview.png" alt="Partner logo 3"></div>
-         <div class="logo-item"><img src="image/images-removebg-preview.png" alt="Partner logo 4"></div>
-         <div class="logo-item"><img src="image/kisspng-toyota-corolla-car-toyota-motor-sales-u-s-a-inc-1713918574954-removebg-preview.png" alt="Partner logo 5"></div>
-         <div class="logo-item"><img src="image/maxresdefault-removebg-preview.png" alt="Partner logo 6"></div>
-         <div class="logo-item"><img src="image/New-FK-Hire-Logo-PNG-removebg-preview.png" alt="Partner logo 7"></div>
+         <div class="logo-item"><img src="../../image/1a5b979111297.560c8b8530503-removebg-preview.png" alt="Partner logo 1"></div>
+         <div class="logo-item"><img src="../../image/Build-It-Hermanus-Logo-removebg-preview.png" alt="Partner logo 2"></div>
+         <div class="logo-item"><img src="../../image/DAF-logo-01-1024x734-removebg-preview.png" alt="Partner logo 3"></div>
+         <div class="logo-item"><img src="../../image/images-removebg-preview.png" alt="Partner logo 4"></div>
+         <div class="logo-item"><img src="../../image/kisspng-toyota-corolla-car-toyota-motor-sales-u-s-a-inc-1713918574954-removebg-preview.png" alt="Partner logo 5"></div>
+         <div class="logo-item"><img src="../../image/maxresdefault-removebg-preview.png" alt="Partner logo 6"></div>
+         <div class="logo-item"><img src="../../image/New-FK-Hire-Logo-PNG-removebg-preview.png" alt="Partner logo 7"></div>
         </div>
        </div>
       </div>
@@ -303,94 +317,135 @@
         <h3 class="font-michroma text-xl md:text-2xl lg:text-3xl text-cyan-400 glow-soft mb-6">Performance, Availability, Scalability</h3>
         <h4 class="font-exo text-lg md:text-xl text-blue-300 font-semibold mb-4">Our business solutions compared to industry demand</h4>
         <p class="font-exo text-blue-200 leading-relaxed text-sm md:text-base">In a fast paced business environment, businesses look to us for technology solutions that can easily adapt to their industry, and provide them with solutions to streamline and automate their workflow. With unified communications we allow our clients to seamlessly connect with their customers, gain insights and increased availability.</p>
-       </div><!-- Spider/Radar Graph -->
+       </div><!-- Interactive Performance Chart -->
        <div class="flex items-center justify-center">
-        <svg width="450" height="450" viewbox="0 0 450 450" class="w-full max-w-lg"><!-- Background circles with percentage markers --> <circle cx="225" cy="225" r="150" fill="none" stroke="#1e293b" stroke-width="1.5" opacity="0.4" /> <circle cx="225" cy="225" r="120" fill="none" stroke="#1e293b" stroke-width="1" opacity="0.3" /> <circle cx="225" cy="225" r="90" fill="none" stroke="#1e293b" stroke-width="1" opacity="0.3" /> <circle cx="225" cy="225" r="60" fill="none" stroke="#1e293b" stroke-width="1" opacity="0.3" /> <circle cx="225" cy="225" r="30" fill="none" stroke="#1e293b" stroke-width="1" opacity="0.3" /> <!-- Percentage circle labels --> <text x="230" y="80" fill="#475569" font-family="Exo 2" font-size="9" opacity="0.7">
-          100%
-         </text> <text x="230" y="110" fill="#475569" font-family="Exo 2" font-size="9" opacity="0.6">
-          80%
-         </text> <text x="230" y="140" fill="#475569" font-family="Exo 2" font-size="9" opacity="0.5">
-          60%
-         </text> <text x="230" y="170" fill="#475569" font-family="Exo 2" font-size="9" opacity="0.4">
-          40%
-         </text> <!-- Axis lines --> <line x1="225" y1="225" x2="225" y2="75" stroke="#334155" stroke-width="1.5" /> <line x1="225" y1="225" x2="355" y2="150" stroke="#334155" stroke-width="1.5" /> <line x1="225" y1="225" x2="355" y2="300" stroke="#334155" stroke-width="1.5" /> <line x1="225" y1="225" x2="225" y2="375" stroke="#334155" stroke-width="1.5" /> <line x1="225" y1="225" x2="95" y2="300" stroke="#334155" stroke-width="1.5" /> <line x1="225" y1="225" x2="95" y2="150" stroke="#334155" stroke-width="1.5" /> <!-- Industry Average (88% baseline - gray polygon) --> <polygon points="225,93 324,159 324,291 225,357 126,291 126,159" fill="#64748b" fill-opacity="0.12" stroke="#64748b" stroke-width="2.5" stroke-opacity="0.5" stroke-dasharray="5,3" /> <!-- Siemtech Performance (blue polygon with actual data) --> <!-- Performance: 95%, Availability: 40%, Scalability: 65%, Stability: 56%, Usability: 65%, Flexibility: 59% --> <polygon points="225,82 285,212 295,265 237,300 191,265 213,177" fill="#0095ff" fill-opacity="0.25" stroke="#0095ff" stroke-width="3.5" class="breathe-animation" /> <!-- Data points with glow - Siemtech values --> <!-- Performance: 95% --> <circle cx="225" cy="82" r="7" fill="#0095ff" stroke="#22d3ee" stroke-width="2.5">
-          <animate attributename="r" values="7;9;7" dur="2.5s" repeatcount="indefinite" />
-         </circle> <!-- Availability: 40% --> <circle cx="285" cy="212" r="7" fill="#0095ff" stroke="#22d3ee" stroke-width="2.5">
-          <animate attributename="r" values="7;9;7" dur="2.5s" begin="0.4s" repeatcount="indefinite" />
-         </circle> <!-- Scalability: 65% --> <circle cx="295" cy="265" r="7" fill="#0095ff" stroke="#22d3ee" stroke-width="2.5">
-          <animate attributename="r" values="7;9;7" dur="2.5s" begin="0.8s" repeatcount="indefinite" />
-         </circle> <!-- Stability: 56% --> <circle cx="237" cy="300" r="7" fill="#0095ff" stroke="#22d3ee" stroke-width="2.5">
-          <animate attributename="r" values="7;9;7" dur="2.5s" begin="1.2s" repeatcount="indefinite" />
-         </circle> <!-- Usability: 65% --> <circle cx="191" cy="265" r="7" fill="#0095ff" stroke="#22d3ee" stroke-width="2.5">
-          <animate attributename="r" values="7;9;7" dur="2.5s" begin="1.6s" repeatcount="indefinite" />
-         </circle> <!-- Flexibility: 59% --> <circle cx="213" cy="177" r="7" fill="#0095ff" stroke="#22d3ee" stroke-width="2.5">
-          <animate attributename="r" values="7;9;7" dur="2.5s" begin="2s" repeatcount="indefinite" />
-         </circle> <!-- Labels with both Siemtech and Industry Average percentages --> <!-- Performance --> <text x="225" y="60" text-anchor="middle" fill="#22d3ee" font-family="Exo 2" font-size="14" font-weight="700">
-          Performance
-         </text> <text x="225" y="50" text-anchor="middle" font-family="Exo 2" font-size="11" font-weight="600">
-          <tspan fill="#0095ff">
-           95%
-          </tspan>
-          <tspan fill="#64748b" dx="3">
-           vs 88%
-          </tspan>
-         </text> <!-- Availability --> <text x="380" y="148" text-anchor="start" fill="#22d3ee" font-family="Exo 2" font-size="14" font-weight="700">
-          Availability
-         </text> <text x="380" y="163" text-anchor="start" font-family="Exo 2" font-size="11" font-weight="600">
-          <tspan fill="#0095ff">
-           40%
-          </tspan>
-          <tspan fill="#64748b" dx="3">
-           vs 88%
-          </tspan>
-         </text> <!-- Scalability --> <text x="380" y="303" text-anchor="start" fill="#22d3ee" font-family="Exo 2" font-size="14" font-weight="700">
-          Scalability
-         </text> <text x="380" y="318" text-anchor="start" font-family="Exo 2" font-size="11" font-weight="600">
-          <tspan fill="#0095ff">
-           65%
-          </tspan>
-          <tspan fill="#64748b" dx="3">
-           vs 88%
-          </tspan>
-         </text> <!-- Stability --> <text x="225" y="400" text-anchor="middle" fill="#22d3ee" font-family="Exo 2" font-size="14" font-weight="700">
-          Stability
-         </text> <text x="225" y="415" text-anchor="middle" font-family="Exo 2" font-size="11" font-weight="600">
-          <tspan fill="#0095ff">
-           56%
-          </tspan>
-          <tspan fill="#64748b" dx="3">
-           vs 88%
-          </tspan>
-         </text> <!-- Usability --> <text x="70" y="303" text-anchor="end" fill="#22d3ee" font-family="Exo 2" font-size="14" font-weight="700">
-          Usability
-         </text> <text x="70" y="318" text-anchor="end" font-family="Exo 2" font-size="11" font-weight="600">
-          <tspan fill="#0095ff">
-           65%
-          </tspan>
-          <tspan fill="#64748b" dx="3">
-           vs 88%
-          </tspan>
-         </text> <!-- Flexibility --> <text x="70" y="148" text-anchor="end" fill="#22d3ee" font-family="Exo 2" font-size="14" font-weight="700">
-          Flexibility
-         </text> <text x="70" y="163" text-anchor="end" font-family="Exo 2" font-size="11" font-weight="600">
-          <tspan fill="#0095ff">
-           59%
-          </tspan>
-          <tspan fill="#64748b" dx="3">
-           vs 88%
-          </tspan>
-         </text> <!-- Legend --> <g transform="translate(130, 425)">
-          <rect x="0" y="0" width="24" height="4" fill="#0095ff" opacity="0.8" rx="1" />
-          <text x="29" y="9" fill="#0095ff" font-family="Exo 2" font-size="12" font-weight="600">
-           Siemtech Performance
-          </text>
-          <rect x="165" y="0" width="24" height="4" fill="#64748b" opacity="0.6" rx="1" stroke-dasharray="3,2" />
-          <text x="194" y="9" fill="#64748b" font-family="Exo 2" font-size="12" font-weight="600">
-           Industry Average (88%)
-          </text>
+        <svg width="500" height="500" viewbox="0 0 500 500" class="w-full max-w-lg" id="performanceChart">
+         <!-- Background circles --> 
+         <circle cx="250" cy="250" r="150" fill="none" stroke="#1e293b" stroke-width="1" opacity="0.3" /> 
+         <circle cx="250" cy="250" r="100" fill="none" stroke="#1e293b" stroke-width="1" opacity="0.2" /> 
+         <circle cx="250" cy="250" r="50" fill="none" stroke="#1e293b" stroke-width="1" opacity="0.2" /> 
+         
+         <!-- Axis lines (6 points for hexagon) -->
+         <line x1="250" y1="250" x2="250" y2="80" stroke="#334155" stroke-width="1" opacity="0.5" />
+         <line x1="250" y1="250" x2="383" y2="142.5" stroke="#334155" stroke-width="1" opacity="0.5" />
+         <line x1="250" y1="250" x2="383" y2="357.5" stroke="#334155" stroke-width="1" opacity="0.5" />
+         <line x1="250" y1="250" x2="250" y2="420" stroke="#334155" stroke-width="1" opacity="0.5" />
+         <line x1="250" y1="250" x2="117" y2="357.5" stroke="#334155" stroke-width="1" opacity="0.5" />
+         <line x1="250" y1="250" x2="117" y2="142.5" stroke="#334155" stroke-width="1" opacity="0.5" />
+         
+         <!-- Static corner labels -->
+         <text x="250" y="55" text-anchor="middle" fill="#cbd5e1" font-family="Exo 2" font-size="13" font-weight="600">Scalability</text>
+         <text x="395" y="140" text-anchor="middle" fill="#cbd5e1" font-family="Exo 2" font-size="13" font-weight="600">Flexibility</text>
+         <text x="395" y="330" text-anchor="middle" fill="#cbd5e1" font-family="Exo 2" font-size="13" font-weight="600">Usability</text>
+         <text x="250" y="445" text-anchor="middle" fill="#cbd5e1" font-family="Exo 2" font-size="13" font-weight="600">Performance</text>
+         <text x="105" y="330" text-anchor="middle" fill="#cbd5e1" font-family="Exo 2" font-size="13" font-weight="600">Stability</text>
+         <text x="105" y="140" text-anchor="middle" fill="#cbd5e1" font-family="Exo 2" font-size="13" font-weight="600">Availability</text>
+         
+         <!-- Industry Average (gray) 88% -->
+         <polygon points="250,87 368,156 368,294 250,363 132,294 132,156" fill="#64748b" fill-opacity="0.15" stroke="#64748b" stroke-width="2" stroke-dasharray="4,2" />
+         
+         <!-- Siemtech Performance (blue) 81% -->
+         <polygon points="250,101 357,170 357,308 250,377 143,308 143,170" fill="#0095ff" fill-opacity="0.25" stroke="#0095ff" stroke-width="3" />
+         
+         <!-- Interactive Data Points -->
+         <g class="data-point" data-label="Scalability" data-values="65,88">
+          <circle cx="250" cy="101" r="10" fill="transparent" stroke="none" style="cursor: pointer;" />
+          <circle cx="250" cy="101" r="6" fill="#0095ff" stroke="#22d3ee" stroke-width="2" />
+          <g class="tooltip" opacity="0" style="pointer-events:none;">
+           <rect x="180" y="35" width="140" height="80" rx="10" fill="#020617" opacity="0.95" />
+           <text x="242" y="55" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="13" font-weight="700">Scalability</text>
+           <rect x="210" y="65" width="14" height="14" rx="3" fill="#c0c0c0" />
+           <text x="229" y="76" fill="white" font-size="14" font-weight="bold">65</text>
+           <rect x="260" y="65" width="14" height="14" rx="3" fill="#0ea5e9" />
+           <text x="279" y="76" fill="#ffffff" font-family="sans-serif" font-size="12" font-weight="700">88</text>
+          </g>
          </g>
+         
+         <g class="data-point" data-label="Flexibility" data-values="59,88">
+          <circle cx="357" cy="170" r="10" fill="transparent" stroke="none" style="cursor: pointer;" />
+          <circle cx="357" cy="170" r="6" fill="#0095ff" stroke="#22d3ee" stroke-width="2" />
+          <g class="tooltip" opacity="0" style="pointer-events:none;">
+           <rect x="375" y="100" width="125" height="80" rx="10" fill="#020617" opacity="0.95" />
+           <text x="437" y="120" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="13" font-weight="700">Flexibility</text>
+           <rect x="395" y="130" width="14" height="14" rx="3" fill="#c0c0c0" />
+           <text x="414" y="141" fill="white" font-size="14" font-weight="bold">59</text>
+           <rect x="445" y="130" width="14" height="14" rx="3" fill="#0ea5e9" />
+           <text x="464" y="141" fill="#ffffff" font-family="sans-serif" font-size="12" font-weight="700">88</text>
+          </g>
+         </g>
+         
+         <g class="data-point" data-label="Usability" data-values="65,88">
+          <circle cx="357" cy="308" r="10" fill="transparent" stroke="none" style="cursor: pointer;" />
+          <circle cx="357" cy="308" r="6" fill="#0095ff" stroke="#22d3ee" stroke-width="2" />
+          <g class="tooltip" opacity="0" style="pointer-events:none;">
+           <rect x="375" y="290" width="125" height="80" rx="10" fill="#020617" opacity="0.95" />
+           <text x="437" y="310" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="13" font-weight="700">Usability</text>
+           <rect x="395" y="320" width="14" height="14" rx="3" fill="#c0c0c0" />
+           <text x="414" y="331" fill="white" font-size="14" font-weight="bold">65</text>
+           <rect x="445" y="320" width="14" height="14" rx="3" fill="#0ea5e9" />
+           <text x="464" y="331" fill="#ffffff" font-family="sans-serif" font-size="12" font-weight="700">88</text>
+          </g>
+         </g>
+         
+         <g class="data-point" data-label="Performance" data-values="81,88">
+          <circle cx="250" cy="377" r="10" fill="transparent" stroke="none" style="cursor: pointer;" />
+          <circle cx="250" cy="377" r="6" fill="#0095ff" stroke="#22d3ee" stroke-width="2" />
+          <g class="tooltip" opacity="0" style="pointer-events:none;">
+           <rect x="195" y="415" width="140" height="80" rx="10" fill="#020617" opacity="0.95" />
+           <text x="277" y="435" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="13" font-weight="700">Performance</text>
+           <rect x="245" y="445" width="14" height="14" rx="3" fill="#c0c0c0" />
+           <text x="264" y="456" fill="white" font-size="14" font-weight="bold">81</text>
+           <rect x="295" y="445" width="14" height="14" rx="3" fill="#0ea5e9" />
+           <text x="314" y="456" fill="#ffffff" font-family="sans-serif" font-size="12" font-weight="700">88</text>
+          </g>
+         </g>
+         
+         <g class="data-point" data-label="Stability" data-values="56,88">
+          <circle cx="143" cy="308" r="10" fill="transparent" stroke="none" style="cursor: pointer;" />
+          <circle cx="143" cy="308" r="6" fill="#0095ff" stroke="#22d3ee" stroke-width="2" />
+          <g class="tooltip" opacity="0" style="pointer-events:none;">
+           <rect x="50" y="320" width="140" height="80" rx="10" fill="#020617" opacity="0.95" />
+           <text x="122" y="340" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="13" font-weight="700">Stability</text>
+           <rect x="90" y="350" width="14" height="14" rx="3" fill="#c0c0c0" />
+           <text x="109" y="361" fill="white" font-size="14" font-weight="bold">56</text>
+           <rect x="140" y="350" width="14" height="14" rx="3" fill="#0ea5e9" />
+           <text x="159" y="361" fill="#ffffff" font-family="sans-serif" font-size="12" font-weight="700">88</text>
+          </g>
+         </g>
+         
+         <g class="data-point" data-label="Availability" data-values="40,88">
+          <circle cx="143" cy="170" r="10" fill="transparent" stroke="none" style="cursor: pointer;" />
+          <circle cx="143" cy="170" r="6" fill="#0095ff" stroke="#22d3ee" stroke-width="2" />
+          <g class="tooltip" opacity="0" style="pointer-events:none;">
+           <rect x="50" y="120" width="140" height="80" rx="10" fill="#020617" opacity="0.95" />
+           <text x="122" y="140" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="13" font-weight="700">Availability</text>
+           <rect x="90" y="150" width="14" height="14" rx="3" fill="#c0c0c0" />
+           <text x="109" y="161" fill="white" font-size="14" font-weight="bold">40</text>
+           <rect x="140" y="150" width="14" height="14" rx="3" fill="#0ea5e9" />
+           <text x="159" y="161" fill="#ffffff" font-family="sans-serif" font-size="12" font-weight="700">88</text>
+          </g>
+         </g>
+         
         </svg>
        </div>
+       <script>
+        document.querySelectorAll('.data-point').forEach(point => {
+          const tooltip = point.querySelector('.tooltip');
+          
+          point.addEventListener('mouseenter', () => {
+            tooltip.setAttribute('opacity', '1');
+          });
+          
+          point.addEventListener('mouseleave', () => {
+            tooltip.setAttribute('opacity', '0');
+          });
+          
+          point.addEventListener('click', () => {
+            const currentOpacity = tooltip.getAttribute('opacity');
+            tooltip.setAttribute('opacity', currentOpacity === '1' ? '0' : '1');
+          });
+        });
+       </script>
       </div>
      </div><!-- 6 Services with Icons -->
      <div class="mb-16 md:mb-20">
@@ -461,37 +516,53 @@
      <div class="mb-16 md:mb-20">
       <div class="bg-gradient-to-r from-cyan-900 to-blue-900 rounded-lg p-1">
        <div class="bg-slate-900 rounded-lg p-8 md:p-12 lg:p-16 text-center">
-        <div class="text-6xl md:text-8xl mb-6">
-         🏢
-        </div>
-        <h3 class="font-michroma text-2xl md:text-3xl lg:text-4xl text-cyan-400 glow-soft mb-4">Innovative Technology Solutions</h3>
-        <p class="font-exo text-blue-200 text-base md:text-lg max-w-3xl mx-auto leading-relaxed">Delivering cutting-edge IT infrastructure and telecommunications services to businesses across South Africa</p>
+        <img src="../../image/connecting.png" alt="Connect Symbol" class="mx-auto mb-6 w-20 h-20 md:w-24 md:h-24">
+        <h3 class="font-michroma text-2xl md:text-3xl lg:text-4xl text-cyan-400 glow-soft mb-4">Always Connected</h3>
+        <p class="font-exo text-blue-200 text-base md:text-lg max-w-3xl mx-auto leading-relaxed">At Siemtech, Always Connected means access to business resources, from anywhere, at anytime and any device. Our network & infrastructure solutions, provides business solutions for people on-the-go.</p>
+        <img src="../../image/respon.png" alt="Always Connected" class="mx-auto mt-6 max-w-xs md:max-w-sm">
+       </div>
+      </div>
+     </div><!-- FAQ Section -->
+     <div class="mb-16 md:mb-20">
+      <h2 class="font-michroma text-2xl md:text-3xl lg:text-4xl text-cyan-400 glow-soft mb-8 md:mb-12 text-center tracking-wide">FREQUENT QUESTIONS</h2>
+      <div class="grid md:grid-cols-2 gap-6 md:gap-8 max-w-4xl mx-auto">
+       <div class="bg-slate-900 bg-opacity-70 border-2 border-blue-800 rounded-lg p-6 md:p-8">
+        <h3 class="font-michroma text-lg md:text-xl text-cyan-400 glow-soft mb-4">Can I host my PBX in the cloud?</h3>
+        <p class="font-exo text-blue-200 leading-relaxed text-sm md:text-base">Yes. We've partnered with a Global Cloud PBX Provider, (3CX). You can either self-host your entire PBX, or we can host your PBX in any of the 3-major cloud providers (Google Cloud, Amazon AWS, Microsoft Azure), providing you with affordability, scalability and reliability.</p>
+       </div>
+       <div class="bg-slate-900 bg-opacity-70 border-2 border-blue-800 rounded-lg p-6 md:p-8">
+        <h3 class="font-michroma text-lg md:text-xl text-cyan-400 glow-soft mb-4">Do I need new network hardware?</h3>
+        <p class="font-exo text-blue-200 leading-relaxed text-sm md:text-base">Not necessarily. We provide you with a free IT Infrastructure, Network and Communications audit, giving us insight into your current setup. After our initial meeting and audit, we will present you with a full and detailed report, including recommendations.</p>
+       </div>
+       <div class="bg-slate-900 bg-opacity-70 border-2 border-blue-800 rounded-lg p-6 md:p-8">
+        <h3 class="font-michroma text-lg md:text-xl text-cyan-400 glow-soft mb-4">Can I make international calls?</h3>
+        <p class="font-exo text-blue-200 leading-relaxed text-sm md:text-base">Yes. Our network team automatically blocks outbound numbers and calls to certain high-risk countries. If you need to specifically make outbound calls to any of these countries, you can simply request written access and we'll allow outbound calls.</p>
+       </div>
+       <div class="bg-slate-900 bg-opacity-70 border-2 border-blue-800 rounded-lg p-6 md:p-8">
+        <h3 class="font-michroma text-lg md:text-xl text-cyan-400 glow-soft mb-4">Is Office 365 Desktop or Cloud Based?</h3>
+        <p class="font-exo text-blue-200 leading-relaxed text-sm md:text-base">A bit of both actually. However, depending on the Office 365 product you take, you can have Office 365 Desktop Applications. If you wish to only have it cloud (browser) based, we have packages that suit your needs, including cloud storage for all your documentation.</p>
        </div>
       </div>
      </div><!-- Testimonials Section -->
      <div class="mb-16 md:mb-20">
-      <h2 class="font-michroma text-2xl md:text-3xl lg:text-4xl text-cyan-400 glow-soft mb-8 md:mb-12 text-center tracking-wide">FREQUENT QUESTIONS</h2>
-      <div class="grid md:grid-cols-3 gap-6 md:gap-8">
-       <div class="bg-slate-900 bg-opacity-70 border-2 border-blue-800 rounded-lg p-6 md:p-8">
-        <div class="text-cyan-400 text-5xl mb-4">
-         💬
+      <h2 class="font-michroma text-2xl md:text-3xl lg:text-4xl text-cyan-400 glow-soft mb-8 md:mb-12 text-center tracking-wide">CLIENT TESTIMONIALS</h2>
+      <div class="relative max-w-4xl mx-auto">
+       <div class="testimonials-container relative overflow-hidden rounded-lg h-64 md:h-80">
+        <div class="testimonial absolute inset-0 opacity-100 transition-opacity duration-1000 flex flex-col items-center justify-center bg-slate-900 bg-opacity-70 border-2 border-blue-800 rounded-lg p-6 md:p-8 text-center">
+         <img src="../../image/imagees.png" alt="Thasasa Logo" class="mb-4 w-16 h-16 md:w-20 md:h-20">
+         <p class="font-exo text-blue-200 leading-relaxed text-sm md:text-base mb-4">"Thank you Rikus and team for your great service, and for taking the time assess our infrastructure. Our system have never been as good as they are now."</p>
+         <p class="font-michroma text-cyan-400 text-lg">Thasasa (Pty) Ltd.</p>
         </div>
-        <p class="font-exo text-blue-200 italic leading-relaxed mb-4 text-sm md:text-base">"It is a pleasure working with a company that live up to their promises. Thank you for the new system, it's truly helping all the staff perform better, and for our client to get a hold of us."</p>
-        <p class="font-exo text-cyan-300 font-semibold">— Toyota</p>
-       </div>
-       <div class="bg-slate-900 bg-opacity-70 border-2 border-blue-800 rounded-lg p-6 md:p-8">
-        <div class="text-cyan-400 text-5xl mb-4">
-         🏛️
+        <div class="testimonial absolute inset-0 opacity-0 transition-opacity duration-1000 flex flex-col items-center justify-center bg-slate-900 bg-opacity-70 border-2 border-blue-800 rounded-lg p-6 md:p-8 text-center">
+         <img src="../../image/1a5b979111297.560c8b8530503-removebg-preview.png" alt="Democratic Alliance Logo" class="mb-4 w-16 h-16 md:w-20 md:h-20">
+         <p class="font-exo text-blue-200 leading-relaxed text-sm md:text-base mb-4">"Thank you Siemtech and Team for you excellent service and insightful advice. You truly lived up to our expectations, and the service you provide is worth every cent."</p>
+         <p class="font-michroma text-cyan-400 text-lg">Democratic Alliance (DA)</p>
         </div>
-        <p class="font-exo text-blue-200 italic leading-relaxed mb-4 text-sm md:text-base">"Professional service delivery and excellent support. Highly recommended for any business looking for reliable IT solutions."</p>
-        <p class="font-exo text-cyan-300 font-semibold">— Democratic Alliance Middelburg</p>
-       </div>
-       <div class="bg-slate-900 bg-opacity-70 border-2 border-blue-800 rounded-lg p-6 md:p-8">
-        <div class="text-cyan-400 text-5xl mb-4">
-         ⭐
+        <div class="testimonial absolute inset-0 opacity-0 transition-opacity duration-1000 flex flex-col items-center justify-center bg-slate-900 bg-opacity-70 border-2 border-blue-800 rounded-lg p-6 md:p-8 text-center">
+         <img src="../../image/kisspng-toyota-corolla-car-toyota-motor-sales-u-s-a-inc-1713918574954-removebg-preview.png" alt="Toyota Logo" class="mb-4 w-16 h-16 md:w-20 md:h-20">
+         <p class="font-exo text-blue-200 leading-relaxed text-sm md:text-base mb-4">"It is a pleasure working with a company that live up to their promises. Thank you for the new system, it's truly helping all the staff perform better, and for our client to get a hold of us."</p>
+         <p class="font-michroma text-cyan-400 text-lg">Toyota</p>
         </div>
-        <p class="font-exo text-blue-200 italic leading-relaxed mb-4 text-sm md:text-base">"Outstanding network infrastructure solutions. Their team is knowledgeable, responsive, and always delivers on time."</p>
-        <p class="font-exo text-cyan-300 font-semibold">— Thasasa (PTY) Ltd Kriel</p>
        </div>
       </div>
      </div><!-- CTA Section -->
@@ -506,14 +577,15 @@
    <footer class="relative z-20 w-full bg-slate-950 py-8 px-6 md:px-12 lg:px-20 border-t border-blue-900 pointer-events-auto">
     <div class="max-w-7xl mx-auto text-center">
      <p class="font-exo text-blue-400 text-sm md:text-base mb-2">© 2024 Siemtech. All rights reserved.</p>
-     <p class="font-exo text-blue-500 text-xs md:text-sm">41 Walter Sisulu Drive, Middelburg, Mpumalanga 1050 | +27 13 282 0048</p>
+     <p class="font-exo text-blue-500 text-xs md:text-sm">9A Hoop Street, Middelburg, Mpumalanga 1050 | +27 13 282 0048</p>
      <div class="footer-map max-w-4xl mx-auto mt-4">
-      <iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=41%20Walter%20Sisulu%20Drive%2C%20Middelburg%2C%20Mpumalanga%201050&output=embed" title="Siemtech location on Google Maps"></iframe>
+      <iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=9A%20Hoop%20Street%2C%20Middelburg%2C%20Mpumalanga%201050&output=embed" title="Siemtech location on Google Maps"></iframe>
      </div>
-     <p class="mt-3 font-exo text-blue-400 text-xs"><a class="underline text-blue-300" href="https://www.google.com/maps/search/?api=1&query=41%20Walter%20Sisulu%20Drive%2C%20Middelburg%2C%20Mpumalanga%201050" target="_blank" rel="noopener">Open in Google Maps</a></p>
+     <p class="mt-3 font-exo text-blue-400 text-xs"><a class="underline text-blue-300" href="https://www.google.com/maps/search/?api=1&query=9A%20Hoop%20Street%2C%20Middelburg%2C%20Mpumalanga%201050" target="_blank" rel="noopener">Open in Google Maps</a></p>
     </div>
    </footer>
   </main>
+  </div>
   <script>
     const defaultConfig = {
       main_title: 'SIEMTECH',
@@ -811,7 +883,7 @@
         
         // Create info display
         const infoDisplay = document.createElement('div');
-        infoDisplay.className = 'fixed top-24 left-6 md:left-12 lg:left-20 bg-slate-900 bg-opacity-90 backdrop-blur-sm border-2 border-cyan-400 rounded-lg p-6 max-w-lg z-30 pointer-events-auto';
+        infoDisplay.className = 'fixed top-24 left-6 md:left-12 lg:left-20 bg-slate-900 bg-opacity-90 backdrop-blur-sm border-2 border-cyan-400 rounded-lg p-6 max-w-lg max-h-80 overflow-y-auto z-30 pointer-events-auto';
         infoDisplay.style.boxShadow = '0 0 30px rgba(0, 149, 255, 0.5)';
         
         let content = '';
@@ -827,10 +899,10 @@
             content = '<h3 class="font-michroma text-xl text-cyan-400 mb-4">Our Solutions</h3><div class="font-exo text-blue-200 leading-relaxed"><h4 class="text-cyan-300 font-semibold mt-3 mb-2">Communications</h4><p class="ml-4">• Voice-over-IP<br>• IP PBX Solutions<br>• Hosting Solutions<br>• Linux Shared Hosting<br>• E-mail Solutions</p><h4 class="text-cyan-300 font-semibold mt-4 mb-2">Connectivity</h4><p class="ml-4">• DSL Solutions<br>• Fiber Internet<br>• LTE/LTE-A</p><h4 class="text-cyan-300 font-semibold mt-4 mb-2">Managed Solutions</h4><p class="ml-4">• IT & Infrastructure Solutions<br>• Network Solutions</p></div>';
             break;
           case 'BLOG':
-            content = '<h3 class="font-michroma text-xl text-cyan-400 mb-3">Latest Updates</h3><p class="font-exo text-blue-200 leading-relaxed">Stay informed with the latest industry news, technology trends, and insights from our expert team.</p>';
+            content = '<h3 class="font-michroma text-xl text-cyan-400 mb-4">Latest Blog Posts</h3><div class="font-exo text-blue-200 space-y-4"><div class="border-l-2 border-cyan-400 pl-4"><a href="blog-saex.html" class="hover:text-cyan-300 transition-colors"><h4 class="text-cyan-300 font-semibold">SAEx and Alcatel Submarine Networks 25,000Km Fiber Cable</h4></a><p class="text-sm text-blue-300 mb-2">January 15, 2016</p><p class="text-sm leading-relaxed mb-2">A new agreement for desktop study has been signed by SAEx and Alcatel Submarine Networks for new 25,000km undersea network cable to link South Africa, Asia and US.</p><a href="blog-saex.html" class="text-cyan-400 hover:text-cyan-300 text-sm font-semibold">Read More →</a></div><div class="border-l-2 border-cyan-400 pl-4"><a href="blog-automation.html" class="hover:text-cyan-300 transition-colors"><h4 class="text-cyan-300 font-semibold">Do more with IT Automation!</h4></a><p class="text-sm text-blue-300 mb-2">September 29, 2018</p><p class="text-sm leading-relaxed mb-2">IT Automation reduce the time you spend on small and mundane tasks and issues, to ensure you can focus on key business issues, like service delivery.</p><a href="blog-automation.html" class="text-cyan-400 hover:text-cyan-300 text-sm font-semibold">Read More →</a></div><div class="border-l-2 border-cyan-400 pl-4"><a href="blog-voip.html" class="hover:text-cyan-300 transition-colors"><h4 class="text-cyan-300 font-semibold">VoIP & IP PBX vs. Fixed Line Dialing!</h4></a><p class="text-sm text-blue-300 mb-2">October 1, 2018</p><p class="text-sm leading-relaxed mb-2">"In some cases, VoIP can drop your company telephone bill by up to 40%", says Rikus Swart, General Manager at Siemtech. It is important to understand your existing telephone bill, and where costs are going to.</p><a href="blog-voip.html" class="text-cyan-400 hover:text-cyan-300 text-sm font-semibold">Read More →</a></div><div class="border-l-2 border-cyan-400 pl-4"><a href="blog-adsl.html" class="hover:text-cyan-300 transition-colors"><h4 class="text-cyan-300 font-semibold">ADSL vs. Fiber vs. LTE</h4></a><p class="text-sm text-blue-300 mb-2">October 5, 2018</p><p class="text-sm leading-relaxed mb-2">Many customers that are not based in metropolitan areas, would probably switch over to Fiber Internet in an instant, but they do have the benefit of sufficient coverage, and infrastructure costs are very high.</p><a href="blog-adsl.html" class="text-cyan-400 hover:text-cyan-300 text-sm font-semibold">Read More →</a></div></div>';
             break;
           case 'CONTACT':
-            content = '<h3 class="font-michroma text-xl text-cyan-400 mb-4">Get In Touch</h3><div class="font-exo text-blue-200 leading-relaxed"><h4 class="text-cyan-300 font-semibold mb-2">Our Office</h4><p class="ml-4 mb-3">41 Walter Sisulu Drive<br>Middelburg<br>Mpumalanga 1050</p><h4 class="text-cyan-300 font-semibold mb-2">Contact Details</h4><p class="ml-4">Phone: +27 13 282 0048<br>Fax: +27 13 282 0049<br>Email: support@siemtech.co.za</p></div>';
+            content = '<h3 class="font-michroma text-xl text-cyan-400 mb-4">Get In Touch</h3><div class="font-exo text-blue-200 leading-relaxed"><h4 class="text-cyan-300 font-semibold mb-2">Our Office</h4><p class="ml-4 mb-3">9A Hoop Street<br>Middelburg<br>Mpumalanga 1050</p><h4 class="text-cyan-300 font-semibold mb-2">Contact Details</h4><p class="ml-4">Phone: +27 13 282 0048<br>Fax: +27 13 282 0049<br>Email: support@siemtech.co.za</p></div>';
             break;
         }
         
@@ -903,6 +975,31 @@
         mapToEditPanelValues
       });
     }
+
+    // Testimonials carousel
+    let currentTestimonial = 0;
+    const testimonials = document.querySelectorAll('.testimonial');
+    const totalTestimonials = testimonials.length;
+
+    function showTestimonial(index) {
+      testimonials.forEach((testimonial, i) => {
+        testimonial.classList.toggle('opacity-100', i === index);
+        testimonial.classList.toggle('opacity-0', i !== index);
+      });
+    }
+
+    function nextTestimonial() {
+      currentTestimonial = (currentTestimonial + 1) % totalTestimonials;
+      showTestimonial(currentTestimonial);
+    }
+
+    // Auto-rotate every 5 seconds
+    setInterval(nextTestimonial, 5000);
+
+    // Initialize
+    showTestimonial(0);
   </script>
- <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9c171eb453cc3575',t:'MTc2OTAwMTc0MS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9c171eb453cc3575',t:'MTc2OTAwMTc0MS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script>
+ <script src="../script.js"></script>
+</body>
 </html>
